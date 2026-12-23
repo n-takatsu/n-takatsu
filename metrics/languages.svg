@@ -21,13 +21,13 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="451.7203560233613" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="451.7203560233613" y="0" width="5.48778047083686" height="8" fill="#336790"/>
-                    <rect mask="url(#languages-bar)" x="457.20813649419824" y="0" width="1.6254003505383234" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="458.83353684473656" y="0" width="0.754914190489217" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="459.5884510352257" y="0" width="0.19641384426353942" height="8" fill="#701516"/>
-                    <rect mask="url(#languages-bar)" x="459.7848648794893" y="0" width="0.1707252748675769" height="8" fill="#264b99"/>
-                    <rect mask="url(#languages-bar)" x="459.95559015435686" y="0" width="0.044409845643123586" height="8" fill="#f7931e"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="451.8045300798884" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="451.8045300798884" y="0" width="5.431989576341453" height="8" fill="#336790"/>
+                    <rect mask="url(#languages-bar)" x="457.2365196562299" y="0" width="1.608875903186323" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="458.8453955594162" y="0" width="0.7472394414393072" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="459.59263500085547" y="0" width="0.19441702530895882" height="8" fill="#701516"/>
+                    <rect mask="url(#languages-bar)" x="459.7870520261645" y="0" width="0.16898961582500888" height="8" fill="#264b99"/>
+                    <rect mask="url(#languages-bar)" x="459.9560416419895" y="0" width="0.04395835801055527" height="8" fill="#f7931e"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
