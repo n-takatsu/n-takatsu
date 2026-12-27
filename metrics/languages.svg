@@ -21,13 +21,13 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="451.87497787504185" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="451.87497787504185" y="0" width="5.385296501669696" height="8" fill="#336790"/>
-                    <rect mask="url(#languages-bar)" x="457.26027437671155" y="0" width="1.5950460970666165" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="458.85532047377814" y="0" width="0.7408162135323959" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="459.59613668731055" y="0" width="0.19274582757328015" height="8" fill="#701516"/>
-                    <rect mask="url(#languages-bar)" x="459.7888825148838" y="0" width="0.16753699066077152" height="8" fill="#264b99"/>
-                    <rect mask="url(#languages-bar)" x="459.9564195055446" y="0" width="0.04358049445537203" height="8" fill="#f7931e"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="451.77047391394717" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="451.77047391394717" y="0" width="5.361775098732072" height="8" fill="#336790"/>
+                    <rect mask="url(#languages-bar)" x="457.13224901267927" y="0" width="1.588079401371856" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="458.7203284140511" y="0" width="0.7375805445853253" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="459.45790895863644" y="0" width="0.3067969237164831" height="8" fill="#264b99"/>
+                    <rect mask="url(#languages-bar)" x="459.7647058823529" y="0" width="0.1919039700685928" height="8" fill="#701516"/>
+                    <rect mask="url(#languages-bar)" x="459.9566098524215" y="0" width="0.043390147578466015" height="8" fill="#f7931e"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -56,15 +56,15 @@
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                            <path fill="#701516" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
-                        </svg>
-                        Ruby
-                    </div>
-                    <div class="field center no-wrap language">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                             <path fill="#264b99" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
                         Inno Setup
+                    </div>
+                    <div class="field center no-wrap language">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                            <path fill="#701516" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                        </svg>
+                        Ruby
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
